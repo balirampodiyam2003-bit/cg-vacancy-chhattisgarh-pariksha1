@@ -3,213 +3,99 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CG VACANCY छत्तीसगढ़ परीक्षा</title>
+<title>CG VACANCY | छत्तीसगढ़ परीक्षा</title>
 
 <style>
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-  font-family:Arial,sans-serif;
-}
-
-body{
-  background:#f1f5f9;
-  color:#222;
-}
-
-header{
-  background:#0b5394;
-  color:white;
-  text-align:center;
-  padding:20px 12px;
-}
-
-header h1{
-  font-size:25px;
-}
-
-header p{
-  margin-top:8px;
-  font-size:14px;
-}
-
-nav{
-  background:#083b69;
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:center;
-}
-
-nav a{
-  color:white;
-  text-decoration:none;
-  padding:12px;
-  font-size:14px;
-}
-
-.search-box{
-  padding:15px;
-  text-align:center;
-}
-
-.search-box input{
-  width:100%;
-  padding:12px;
-  border:1px solid #ccc;
-  border-radius:8px;
-  font-size:16px;
-}
-
-.categories{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:10px;
-  padding:15px;
-}
-
-.category{
-  background:white;
-  padding:16px 10px;
-  text-align:center;
-  border-radius:10px;
-  box-shadow:0 2px 6px rgba(0,0,0,.08);
-  font-weight:bold;
-}
-
-h2{
-  padding:15px;
-  color:#0b5394;
-}
-
-.job{
-  background:white;
-  margin:12px;
-  padding:15px;
-  border-radius:10px;
-  box-shadow:0 2px 6px rgba(0,0,0,.08);
-}
-
-.job h3{
-  color:#222;
-  margin-bottom:10px;
-}
-
-.job p{
-  margin:7px 0;
-  font-size:14px;
-}
-
-button{
-  background:#0b5394;
-  color:white;
-  border:none;
-  padding:11px 15px;
-  border-radius:7px;
-  margin-top:10px;
-  cursor:pointer;
-}
-
-.whatsapp{
-  display:block;
-  background:#128c7e;
-  color:white;
-  text-align:center;
-  margin:15px;
-  padding:14px;
-  border-radius:8px;
-  text-decoration:none;
-  font-weight:bold;
-}
-
-footer{
-  background:#083b69;
-  color:white;
-  text-align:center;
-  padding:20px;
-  margin-top:20px;
-}
-
-@media(min-width:700px){
-  .categories{
-    grid-template-columns:repeat(4,1fr);
-  }
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f3f6fb;color:#222}
+header{background:#0b5394;color:white;padding:15px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:58px;height:58px;border-radius:50%;background:#ffcf33;color:#123;
+display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:20px}
+.brand h1{font-size:22px}
+.brand p{font-size:13px;margin-top:4px}
+.banner{margin:15px;border-radius:12px;padding:25px 15px;text-align:center;
+background:linear-gradient(135deg,#0b5394,#0c8bba);color:white}
+.banner h2{font-size:25px;margin-bottom:8px}
+.banner p{font-size:15px}
+.search{padding:15px}
+.search input{width:100%;padding:13px;border:1px solid #ccc;border-radius:8px;font-size:16px}
+.menu{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:15px}
+.menu div{background:white;padding:20px 10px;text-align:center;border-radius:10px;
+box-shadow:0 2px 7px #ddd;font-weight:bold}
+h2.section{padding:15px;color:#0b5394}
+.job{background:white;margin:12px;padding:15px;border-radius:10px;box-shadow:0 2px 7px #ddd}
+.job h3{margin-bottom:10px}
+.job p{margin:7px 0;font-size:14px}
+.job button{background:#0b5394;color:white;border:0;padding:11px;border-radius:7px;margin-top:10px}
+.whatsapp{display:block;text-decoration:none;text-align:center;background:#168c7e;color:white;
+padding:14px;margin:15px;border-radius:9px;font-weight:bold}
+footer{background:#083b69;color:white;text-align:center;padding:20px;margin-top:20px}
 </style>
 </head>
 
 <body>
 
 <header>
-  <h1>CG VACANCY</h1>
-  <p>छत्तीसगढ़ परीक्षा एवं रोजगार अपडेट</p>
-  <p>सरकारी नौकरी | रिजल्ट | एडमिट कार्ड</p>
+<div class="brand">
+<div class="logo">CG</div>
+<div>
+<h1>CG VACANCY</h1>
+<p>छत्तीसगढ़ परीक्षा एवं रोजगार अपडेट</p>
+</div>
+</div>
 </header>
 
-<nav>
-  <a href="#">Home</a>
-  <a href="#jobs">CG Jobs</a>
-  <a href="#jobs">All India Jobs</a>
-  <a href="#jobs">Results</a>
-  <a href="#jobs">Admit Card</a>
-</nav>
-
-<div class="search-box">
-  <input type="text" id="search"
-  placeholder="भर्ती खोजें..."
-  oninput="searchJobs()">
+<div class="banner">
+<h2>CG VACANCY</h2>
+<p>छत्तीसगढ़ परीक्षा</p>
+<p>सरकारी नौकरी • रिजल्ट • एडमिट कार्ड</p>
 </div>
 
-<div class="categories">
-  <div class="category">🏛️ CG Government Jobs</div>
-  <div class="category">🇮🇳 All India Jobs</div>
-  <div class="category">🎓 Results</div>
-  <div class="category">🪪 Admit Card</div>
-  <div class="category">📝 Answer Key</div>
-  <div class="category">📢 Latest Updates</div>
-  <div class="category">🎓 Admission</div>
-  <div class="category">📚 Exam News</div>
+<div class="search">
+<input type="search" id="search" placeholder="🔍 भर्ती खोजें..." oninput="searchJobs()">
 </div>
 
-<h2 id="jobs">📢 Latest Job Updates</h2>
+<div class="menu">
+<div>🏛️ CG Government Jobs</div>
+<div>🇮🇳 All India Jobs</div>
+<div>🎓 Results</div>
+<div>🪪 Admit Card</div>
+<div>📝 Answer Key</div>
+<div>📢 Latest Updates</div>
+<div>📚 Admission</div>
+<div>📖 Exam News</div>
+</div>
 
-<div id="jobList">
+<h2 class="section">📢 Latest Job Updates</h2>
 
+<div id="jobs">
 <div class="job">
-  <h3>नई भर्ती की जानकारी जल्द यहाँ आएगी</h3>
-  <p>📍 राज्य: छत्तीसगढ़</p>
-  <p>📅 आवेदन की तारीख: आधिकारिक नोटिफिकेशन देखें</p>
-  <p>📌 यह एक डेमो पोस्ट है।</p>
-  <button onclick="alert('Official Notification उपलब्ध होने पर यहाँ जोड़ा जाएगा।')">
-  Notification
-  </button>
+<h3>भर्ती अपडेट जल्द प्रकाशित होगी</h3>
+<p>📍 छत्तीसगढ़</p>
+<p>📅 आवेदन की तारीख: आधिकारिक नोटिफिकेशन देखें</p>
+<p>यह डेमो पोस्ट है।</p>
+<button onclick="alert('आधिकारिक नोटिफिकेशन उपलब्ध होने पर यहाँ लिंक जोड़ा जाएगा।')">
+Notification
+</button>
+</div>
 </div>
 
-</div>
-
-<a class="whatsapp" href="#" target="_blank">
-📲 WhatsApp Group Join करें
-</a>
-
-<a class="whatsapp" href="#" target="_blank">
-📢 WhatsApp Channel Join करें
-</a>
+<a class="whatsapp" href="#" target="_blank">📲 WhatsApp Group Join करें</a>
+<a class="whatsapp" href="#" target="_blank">📢 WhatsApp Channel Join करें</a>
 
 <footer>
-  <p>CG VACANCY छत्तीसगढ़ परीक्षा</p>
-  <p>Jobs | Results | Admit Card | Answer Key</p>
-  <p>© 2026</p>
+<p>CG VACANCY छत्तीसगढ़ परीक्षा</p>
+<p>Jobs | Results | Admit Card | Answer Key</p>
+<p>© 2026</p>
 </footer>
 
 <script>
 function searchJobs(){
-  let input=document.getElementById("search").value.toLowerCase();
-  let jobs=document.querySelectorAll(".job");
-
-  jobs.forEach(job=>{
-    let text=job.innerText.toLowerCase();
-    job.style.display=text.includes(input)?"block":"none";
-  });
+let q=document.getElementById("search").value.toLowerCase();
+document.querySelectorAll(".job").forEach(j=>{
+j.style.display=j.innerText.toLowerCase().includes(q)?"block":"none";
+});
 }
 </script>
 
