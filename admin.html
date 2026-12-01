@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CG VACANCY Admin</title>
+<style>
+body{font-family:Arial;background:#f1f5f9;padding:15px;color:#222}
+.box{background:white;padding:18px;border-radius:12px;max-width:600px;margin:auto}
+h2{background:#075394;color:white;padding:15px;border-radius:8px;text-align:center}
+input,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px;box-sizing:border-box}
+button{width:100%;padding:13px;background:#075394;color:white;border:0;border-radius:8px;font-weight:bold;margin-top:10px}
+#output{height:300px}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>CG VACANCY Admin</h2>
+<p>छत्तीसगढ़ परीक्षा एवं रोजगार अपडेट</p>
+
+<input id="title" placeholder="भर्ती का नाम">
+<input id="department" placeholder="विभाग का नाम">
+<input id="posts" placeholder="पद एवं पदों की संख्या">
+<input id="qualification" placeholder="शैक्षणिक योग्यता">
+<input id="date" placeholder="आवेदन की अंतिम तारीख">
+<input id="source" placeholder="मूल पोस्ट का लिंक">
+<input id="official" placeholder="Official Notification लिंक">
+<input id="apply" placeholder="आवेदन लिंक">
+
+<textarea id="details" rows="5" placeholder="भर्ती की अन्य जानकारी"></textarea>
+
+<button onclick="generate()">पोस्ट तैयार करें</button>
+
+<textarea id="output" placeholder="यहाँ पोस्ट का कोड आएगा"></textarea>
+
+<button onclick="copyPost()">पोस्ट कॉपी करें</button>
+</div>
+
+<script>
+function generate(){
+let t=document.getElementById("title").value;
+let d=document.getElementById("department").value;
+let p=document.getElementById("posts").value;
+let q=document.getElementById("qualification").value;
+let dt=document.getElementById("date").value;
+let s=document.getElementById("source").value;
+let o=document.getElementById("official").value;
+let a=document.getElementById("apply").value;
+let info=document.getElementById("details").value;
+
+let html=`<article>
+<h1>${t}</h1>
+<p><b>CG VACANCY छत्तीसगढ़ परीक्षा</b></p>
+<h2>भर्ती का विवरण</h2>
+<p><b>विभाग:</b> ${d}</p>
+<p><b>पद:</b> ${p}</p>
+<p><b>योग्यता:</b> ${q}</p>
+<p><b>अंतिम तारीख:</b> ${dt}</p>
+<p>${info}</p>
+<h2>महत्वपूर्ण लिंक</h2>
+<p><a href="${o}">Official Notification</a></p>
+<p><a href="${a}">Apply Online</a></p>
+<p>Source: <a href="${s}">जानकारी का स्रोत</a></p>
+</article>`;
+
+document.getElementById("output").value=html;
+}
+
+function copyPost(){
+let out=document.getElementById("output");
+out.select();
+navigator.clipboard.writeText(out.value)
+.then(()=>alert("पोस्ट कॉपी हो गई!"))
+.catch(()=>alert("पोस्ट को मैन्युअली कॉपी करें।"));
+}
+</script>
+
+</body>
+</html>
